@@ -1,0 +1,17 @@
+<form>
+    <label for="temperatura"><b>Ingrese temperatura: </b></label><br>
+    <input id="F" type="text" placeholder="Ingrese temperatura..."/>
+    <button onclick="calcular()">CALCULAR</button>
+    <p id="resultado"></p>
+
+      <script> 
+      function calcular(){
+        const F = document.getElementById('F').value;
+        const r = (parseInt(F-32) * 5/9).value;
+        document.getElementById('resultado').innerHTML = r;
+      }
+      </script>
+
+
+</form>
+
